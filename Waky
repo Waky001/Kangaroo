@@ -1,0 +1,25 @@
+There's 1 ETH in this Public Address:
+0x3f97062563fdbB518016DEdA3EfFD677202376a1
+
+Here's 70% of its Private Key:
+0xd442639c00bd94186ec54e30923245b8210e2611444d0xxxxxxxxxxxxxxxxxxx
+
+It's been doxxed onchain since Saturday.
+
+Cracking the rest is computationally infeasible, unless:
+
+1) You find a vulnerability in the blur algorithm I used and reverse it.
+
+2) You narrow the keyspace with ink-density analysis.
+
+3) I expose the Public Key (not to be confused with Public Address) with a signature, making it trivial to solve in seconds. If I ever want to sweep this address later, a stuck/failed TX in the public mempool means bots will drain it immediately.
+
+Plenty of noobs redact using *standard blur* and assume their details are safe. Generally, it just means they aren't a worthy target.
+
+Advanced Blur sits a tier higher, warping pixels and adding noise before blurring.
+
+Intelligence Agencies default to [solid blackout] for a reason. Even against future supercomputers, you can't reverse pixels that no longer exist, so why trust any blur algorithm at all?
+
+Nevertheless, 100% of the Private Key is in the screenshot below, guarded only by an Advanced Blur on default settings.
+
+Font: Menlo Bold, 22pt
